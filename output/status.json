@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-29 22:36:21",
+  "update_time": "2026-11-30 07:22:41",
   "sources": [
     "IPTV4 主源(带台标EPG)",
     "IPTV4 TXT(备份)",
@@ -18,17 +18,17 @@
     "gitee xxy002 直播源",
     "iptv-org 全球索引(港澳台+大陆)"
   ],
-  "crawled": 2980,
-  "dedup": 2196,
+  "crawled": 3034,
+  "dedup": 2226,
   "upstream": {
     "enabled": true,
     "repo": "primary-upstream",
     "file": "tv/iptv4.m3u",
     "ok": true,
-    "sha": "97579c0050f0",
-    "commit_time": "2026-11-29T10:12:55Z",
-    "message": "更新IPTV4/IPTV6最新可用直播源by198(iptvfind) 2026-11-29 18:12:55",
-    "lag_minutes": 263
+    "sha": "02a42f7949af",
+    "commit_time": "2026-11-29T22:11:05Z",
+    "message": "更新IPTV4/IPTV6最新可用直播源by198(iptvfind) 2026-11-30 06:11:05",
+    "lag_minutes": 71
   },
   "alias": {
     "enabled": true,
@@ -58,15 +58,15 @@
       "xml": true
     }
   ],
-  "http_ok": 896,
-  "passed": 559,
-  "dead": 1300,
+  "http_ok": 934,
+  "passed": 584,
+  "dead": 1292,
   "groups": 10,
-  "avg_latency_ms": 826,
+  "avg_latency_ms": 607,
   "keyword_blocked": 0,
   "dup_urls": 0,
-  "channels": 265,
-  "redundant_channels": 347,
-  "cross_group_copies": 53,
+  "channels": 269,
+  "redundant_channels": 371,
+  "cross_group_copies": 56,
   "multi_group": true
 }
